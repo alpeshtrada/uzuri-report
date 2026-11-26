@@ -66,7 +66,7 @@ th{text-align:left;font-weight:600;border-bottom:2px solid var(--ink);padding:10
 td{border-bottom:1px solid var(--line);padding:12px 12px 12px 0;vertical-align:top}
 td:first-child{font-weight:600;width:20%}
 .tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
-.tag.no{background:color-mix(in srgb,var(--rose) 14%,transparent);color:var(--rose)}
+.tag.no{background:color-mix(in srgb,#c77d1a 16%,transparent);color:light-dark(#8a5410,#e8b46a)}
 .tag.fixable{background:color-mix(in srgb,var(--good) 16%,transparent);color:var(--good)}
 .inc{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px}
 .inc div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
@@ -180,13 +180,13 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--quiet)}
 <section class="band alt" id="eligibility">
 <div class="wrap">
   <h2>Why Shopify shows the store as "not eligible" for Shop and AI shopping</h2>
-  <p>The AI shopping block comes from a Shopify rule that no UK-only store can meet today. The Shop app block is very likely fixable, and we fix it in month one.</p>
+  <p>Both can be fixed. The Shop app block is most likely an app and product issue, and we fix it in month one. The AI shopping block is about the store's account standing with Shopify, which builds over time.</p>
   <div class="scroll">
   <table class="stack">
     <thead><tr><th>Channel</th><th>What Shopify requires</th><th>Where Uzuri stands</th><th>What we will do</th></tr></thead>
     <tbody>
       <tr><td>Shop app <br><span class="tag fixable">Fixable</span></td><td>Shopify Payments active, chargebacks under 5% over 90 days, a public Online Store, and no age-verification or login-gating apps. Medications and medical devices are prohibited on Shop (<a href="https://help.shopify.com/en/manual/online-sales-channels/shop/eligibility/requirements">requirements</a>, <a href="https://help.shopify.com/en/manual/online-sales-channels/shop/eligibility/prohibited-products">prohibited products</a>).</td><td>The store is public, all policies are published and Shop Pay is on. Two likely blockers: a Yoti age-verification page is live, and 22 prescription-only products are listed.</td><td>Confirm the exact reason in the Shop channel, rework the age-verification step and keep prescription items off Shop. Approved products can still appear. Shopify updates the status within 48 hours.</td></tr>
-      <tr><td>AI shopping (ChatGPT, Copilot and others) <br><span class="tag no">Not available in the UK yet</span></td><td>Products must ship to the US or Canada to join Shopify Catalog, which feeds these assistants (<a href="https://help.shopify.com/en/manual/shopify-catalog/requirements">Shopify Catalog requirements</a>).</td><td>The store ships to the UK only, so it can't qualify. Plan, policies and settings are otherwise in order.</td><td>Shipping medical-grade skincare abroad isn't right for a UK clinic. We complete product data so assistants can still find Uzuri through web search, and recheck when Shopify opens this to the UK.</td></tr>
+      <tr><td>AI shopping (ChatGPT, Copilot, Meta and others) <br><span class="tag no">Builds over time</span></td><td>To join Shopify Catalog, which feeds these assistants, the store must pass Shopify's account-standing checks: a secured, verified account and a history of well-managed orders (<a href="https://help.shopify.com/en/manual/shopify-catalog/requirements">Shopify Catalog requirements</a>).</td><td>Shopify's message: the store doesn't currently meet the Catalog requirements, and a strong history of legitimate, well-managed orders will improve its standing. Plan, policies and settings are in order.</td><td>Secure the account (two-step login, verified email, identity and business verification if prompted), fulfill orders promptly with tracking, keep chargebacks low and pay Shopify bills on time. Recovery flows and the Shop fix add steady, legitimate orders. We recheck the status every month.</td></tr>
     </tbody>
   </table>
   </div>
